@@ -1,10 +1,10 @@
 # 🛡️ SpamGuard
 
-### Clean. Fast. Intelligent Spam Detection.
+### Smart. Reliable. AI-Powered Spam Detection.
 
-**SpamGuard** is a lightweight hybrid spam-detection web application that combines a trained machine-learning model with rule-based scam detection to identify suspicious SMS messages in real time.
+**SpamGuard** is a lightweight web application designed to detect spam messages and potential SMS scams using a hybrid approach that combines machine learning with rule-based detection.
 
-It is built as a simple full-stack mini project with a polished browser interface, a FastAPI backend, and a pre-trained NLP model using TF-IDF features.
+It uses a pre-trained NLP model with TF-IDF vectorization to analyze message content and identify suspicious patterns. Built with a **FastAPI backend** and a clean, interactive browser interface, SpamGuard provides a simple way to analyze messages and detect potential threats.
 
 ---
 
