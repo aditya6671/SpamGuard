@@ -328,6 +328,8 @@ Hey bro, are you coming to class tomorrow?
 - 🔒 Production CORS and API security configuration
 
 ---
+<img width="747" height="488" alt="image" src="https://github.com/user-attachments/assets/7a0b6dd2-186a-4f7c-ad64-99c09c1ae7a1" />
+<img width="688" height="442" alt="image" src="https://github.com/user-attachments/assets/b3ab8b93-9050-4df2-8b18-de90fa00ceb5" />
 
 ## 👨‍💻 Author
 
