@@ -1,6 +1,4 @@
-# 🛡️ SpamGuard
-
-### Smart. Reliable. AI-Powered Spam Detection.
+# **🛡️ 𝙎̲𝙥̲𝙖̲𝙢̲𝙂̲𝙪̲𝙖̲𝙧̲𝙙̲ : 𝙎̲𝙢̲𝙖̲𝙧̲𝙩̲. 𝙍̲𝙚̲𝙡̲𝙞̲𝙖̲𝙗̲𝙡̲𝙚̲. 𝘼̲𝙄̲-𝙋̲𝙤̲𝙬̲𝙚̲𝙧̲𝙚̲𝙙̲ 𝙎̲𝙥̲𝙖̲𝙢̲ 𝘿̲𝙚̲𝙩̲𝙚̲𝙘̲𝙩̲𝙞̲𝙤̲𝙣̲.**:->
 
 **SpamGuard** is a lightweight web application designed to detect spam messages and potential SMS scams using a hybrid approach that combines machine learning with rule-based detection.
 
@@ -8,7 +6,7 @@ It uses a pre-trained NLP model with TF-IDF vectorization to analyze message con
 
 ---
 
-## ✨ Features
+## ✨ 𝙵̲𝚎̲𝚊̲𝚝̲𝚞̲𝚛̲𝚎̲𝚜̲ :
 
 - 🤖 **Machine-Learning Detection** — Uses a saved NLP classification model to estimate whether a message is spam.
 - 🧠 **Hybrid Detection Engine** — Combines ML probability with keyword and regex-based scam rules.
@@ -24,7 +22,7 @@ It uses a pre-trained NLP model with TF-IDF vectorization to analyze message con
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ 𝙰̲𝚛̲𝚌̲𝚑̲𝚒̲𝚝̲𝚎̲𝚌̲𝚝̲𝚞̲𝚛̲𝚎̲ :
 
 ```text
                     ┌─────────────────────────┐
@@ -62,7 +60,7 @@ It uses a pre-trained NLP model with TF-IDF vectorization to analyze message con
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 𝚃̲𝚎̲𝚌̲𝚑̲ 𝚂̲𝚝̲𝚊̲𝚌̲𝚔̲ :
 
 | Layer | Technology |
 |---|---|
@@ -77,7 +75,7 @@ It uses a pre-trained NLP model with TF-IDF vectorization to analyze message con
 
 ---
 
-## 📁 Project Structure
+## 📁 𝙿̲𝚛̲𝚘̲𝚓̲𝚎̲𝚌̲𝚝̲ 𝚂̲𝚝̲𝚛̲𝚞̲𝚌̲𝚝̲𝚞̲𝚛̲𝚎̲ :
 
 ```text
 SpamGuard/
@@ -100,8 +98,7 @@ SpamGuard/
 > `venv/`, Python cache files and compiled Python files are intentionally excluded from Git through `.gitignore`.
 
 ---
-
-## 🚀 Getting Started
+## 🚀 𝙶̲𝚎̲𝚝̲𝚝̲𝚒̲𝚗̲𝚐̲ 𝚂̲𝚝̲𝚊̲𝚛̲𝚝̲𝚎̲𝚍̲ :
 
 ### 1. Clone the repository
 
@@ -146,7 +143,7 @@ http://127.0.0.1:8000
 
 ---
 
-## 🌐 Run the Frontend
+## 🌐 𝚁̲𝚞̲𝚗̲ 𝚝̲𝚑̲𝚎̲ 𝙵̲𝚛̲𝚘̲𝚗̲𝚝̲𝚎̲𝚗̲𝚍̲ :
 
 Open `spam.html` using **VS Code Live Server**.
 
@@ -224,7 +221,7 @@ Accepts a JSON body:
 
 ---
 
-## 🧠 How Detection Works
+## 🧠 𝙷̲𝚘̲𝚠̲ 𝙳̲𝚎̲𝚝̲𝚎̲𝚌̲𝚝̲𝚒̲𝚘̲𝚗̲ 𝚆̲𝚘̲𝚛̲𝚔̲𝚜̲ :
 
 SpamGuard uses a two-part decision system:
 
@@ -250,7 +247,7 @@ The final spam score blends the ML probability with the rule-based score.
 
 ---
 
-## 🏋️ Train the Model Again
+## 🏋️ 𝚃̲𝚛̲𝚊̲𝚒̲𝚗̲ 𝚝̲𝚑̲𝚎̲ 𝙼̲𝚘̲𝚍̲𝚎̲𝚕̲ 𝙰̲𝚐̲𝚊̲𝚒̲𝚗̲ :
 
 The included training pipeline reads the SMS dataset from:
 
@@ -278,14 +275,13 @@ python trainmodel.py
 > The repository also contains `spam.py`, which provides an alternative training/testing implementation.
 
 ---
-
-## 📊 Dataset
+## 📊 𝙳̲𝚊̲𝚝̲𝚊̲𝚜̲𝚎̲𝚝̲ :
 
 The project uses the **UCI SMS Spam Collection** dataset. The frontend project description identifies it as a collection of **5,572 SMS messages** and displays an approximately **98% accuracy** figure. The training script calculates the actual accuracy and classification report each time the model is trained.
 
 ---
 
-## 🛡️ Example Messages
+## 🛡️ 𝙴̲𝚡̲𝚊̲𝚖̲𝚙̲𝚕̲𝚎̲ 𝙼̲𝚎̲𝚜̲𝚜̲𝚊̲𝚐̲𝚎̲𝚜̲ :
 
 ### Spam
 
